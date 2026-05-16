@@ -1,0 +1,11 @@
+services:
+  cspt-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: react-cspt-research-lab
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    # The application is entirely client-side; no backend service is required.
+    # If you add a mock Express backend later, define it as a second service here.
